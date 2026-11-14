@@ -4,3 +4,7 @@ al nrb='nixos-rebuild boot'
 al nrs='nixos-rebuild switch'
 al ncg='nix-collect-garbage -d'
 al ns='nix search nixpkgs'
+function upgrade() {
+	sudo nixos-rebuild switch --upgrade
+	sudo flatpak upgrade
+}

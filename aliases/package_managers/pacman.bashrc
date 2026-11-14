@@ -6,3 +6,8 @@ al pacsearch='pacman -Ss'
 if command -v paru ;then
 	al yay=paru
 fi
+function upgrade(){
+	sudo pacman -Syyu
+	sudo flatpak upgrade
+	yay
+}
