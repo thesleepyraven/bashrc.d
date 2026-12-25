@@ -1,6 +1,6 @@
 al nconfig='nvim /etc/nixos'
 al nrb='nixos-rebuild boot --sudo'
 al nrs='nixos-rebuild switch --sudo'
-al ncg='nix-collect-garbage -d --sudo'
+al ncg='nix-collect-garbage -d'
 al ns='nix search nixpkgs'
 al upgrade='nixos-rebuild switch --upgrade --sudo'
