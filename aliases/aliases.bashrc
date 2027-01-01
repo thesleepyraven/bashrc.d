@@ -8,6 +8,7 @@ al rmr='rm -r'
 al rmf='rm -f'
 al snano='sudo nano'
 al nsmi=nvidia-smi
+al db=distrobox
 if [ -d ~/.bashrc.d/aliases/package_managers ];then
 	. $BASHRC_DIR/aliases/package_managers/setup.bashrc
 fi
@@ -17,5 +18,3 @@ if [ -d ~/scripts ];then
 		al $x=~/scripts/$x
 	done
 fi
-al flutter='fvm flutter'
-al dart='fvm dart'
