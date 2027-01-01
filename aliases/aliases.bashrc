@@ -9,7 +9,7 @@ al rmf='rm -f'
 al snano='sudo nano'
 al nsmi=nvidia-smi
 al db=distrobox
-al dbc='distrobox create --home ~/db'
+al dbc='distrobox create'
 al dbe='distrobox enter'
 al dbr='distrobox rm'
 if [ -d ~/.bashrc.d/aliases/package_managers ];then
